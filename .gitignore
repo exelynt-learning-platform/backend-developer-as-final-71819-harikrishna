@@ -1,0 +1,43 @@
+# Compiled class files
+target/
+*.class
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE
+.idea/
+*.iml
+*.iws
+.eclipse/
+.settings/
+.classpath
+.project
+*.sts4-cache
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Environment files — NEVER commit secrets
+.env
+.env.local
+.env.production
+application-local.properties
+application-secret.properties
+
+# Log files
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+spring-shell.log
